@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: razorpaycl
+
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5439/razorpay_db}
+    username: ${DB_USER:Asmit}
+    password: ${DB_PASS:1234}
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: false
